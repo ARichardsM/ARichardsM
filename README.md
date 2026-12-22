@@ -11,19 +11,21 @@ I’m also exploring UX and GUI design using the Godot Engine.
 ***[Main]* Godot UI Project**  
 The Godot UI Project is a project focused on integrating previous work, including the Character Tracker and SFML Tabletop projects, to create a user interface system. By leveraging the Godot UI system and C# the project seeks to help determine group compatability via data visualization with intuitive, efficient UI designs. This effort aims to deepen expertise in interactive system design while advancing previous projects.
 
-***[Side]* DAT R Project**
+***[1]* DAT R Project**
 A recreation of the Best-Selling Books Data Analysis project in R. The goal is to present more comprehensive data while introducing softer coding practices through the use of R.
 
+***[2]* Automated Deduction Project**  
+The Automated Deduction Project is based on the website BrantSteele.net, and is designed to provide a method of automated selection, in the style of a tournment or a reality competition.
+
+***[3]* Incremental**
+A simple incremental project based on the idle game genre, to be used as a foundation for future projects.
 
 <br>
-
-***[Backlog]* Automated Deduction Project**  
-The Automated Deduction Project is based on the website BrantSteele.net, and is designed to provide a method of automated selection, in the style of a tournment or a reality competition.
 
 ***[Backlog]* Group Reaction Monitor**  
 The Group Reaction Monitor is a project utilizing the Godot engine, with a focus on its online capabilities and scripting in C# and GDScript. The objective is to refine and expand upon the web service capstone project by:
 1. Streamlining the previous version.
-2. Adding features that were theorized or recommended for the original version. 
+2. Adding features that were theorized or recommended for the original version.
 
 <br>
 
